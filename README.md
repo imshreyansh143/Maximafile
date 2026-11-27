@@ -85,7 +85,6 @@ load(vect);
 V: x^2*y*i + y^2*z*j+z^2*x*k;
 div(V);
 
-
 Practical -13
 
 load(vect);
